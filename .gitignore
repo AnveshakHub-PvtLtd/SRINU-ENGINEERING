@@ -1,4 +1,7 @@
 *.jpg
-.*jpeg
-.*png
+*.jpeg
+*.png
+*.JPG
+*.JPEG
+*.PNG
 Docs/
